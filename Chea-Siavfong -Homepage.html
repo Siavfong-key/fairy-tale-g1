@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Tales | Homepage</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-[#F4FAF7]">
+
+    <header class="bg-[#E1F0EB] sticky top-0 z-50 shadow-sm">
+
+        <nav class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+
+            <a href="#home" class="flex items-center gap-3">
+
+                <div class="w-11 h-11 bg-[#1C645D] rounded-xl flex items-center justify-center">
+                    <span class="text-2xl">📖</span>
+                </div>
+
+                <div>
+                    <h1 class="text-xl font-bold text-[#1C645D]">
+                        Little Tales
+                    </h1>
+
+                    <p class="text-xs text-gray-500">
+                        A little wonder before lights out.
+                    </p>
+                </div>
+
+            </a>
+
+            <div class="hidden md:flex items-center gap-6">
+
+                <a href="#home" class="text-[#1C645D] font-bold">
+                    🏠 Home
+                </a>
+
+                <a href="#explore" class="text-[#1C645D] font-bold">
+                    🧭 Explore Stories
+                </a>
+
+                <a href="#subscription" class="text-[#1C645D] font-bold">
+                    ☆ Subscription
+                </a>
+
+                <select aria-label="Select language"
+                    class="border border-[#1C645D] rounded-full px-3 py-2 text-[#1C645D]">
+                    <option>🌐 English</option>
+                    <option>🌐 Khmer</option>
+                    <option>🌐 Chinese</option>
+                </select>
+
+                <button type="button" aria-label="Toggle dark mode" class="text-xl">
+                    🌙
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section id="home" class="bg-[#E1F0EB] rounded-2xl p-6 md:p-8 scroll-mt-20">
+
+            <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-8">
+
+                <div>
+
+                    <p class="text-sm font-bold tracking-widest text-[#1C645D] mb-4">
+                        THE LITTLE TALES LIBRARY
+                    </p>
+
+                    <h2 class="text-4xl md:text-5xl font-bold text-[#1B302C] leading-tight mb-4">
+                        Big adventures for little readers.
+                    </h2>
+
+                    <p class="text-base text-gray-600 mb-6">
+                        Find magical stories for curious minds. Read together, or listen along at bedtime.
+                    </p>
+
+                    <a href="#explore"
+                        class="inline-block bg-[#1C645D] text-white font-semibold px-5 py-3 rounded-xl hover:bg-[#15534E] transition">
+                        Explore stories →
+                    </a>
+
+                </div>
+
+                <div>
+
+                    <img src="/src/assets/hmm.png" alt="Magical storybook with a fox under the moon"
+                        class="w-full h-[300px] md:h-[410px] object-cover rounded-2xl">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="explore" class="bg-[#F4FAF7] py-8 px-6 scroll-mt-20">
+
+            <div class="max-w-6xl mx-auto">
+
+                <p class="text-sm font-bold text-[#B08A28] mb-2">
+                    FIND YOUR NEXT TALE
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold text-[#1C645D] mb-4">
+                    Browse by category
+                </h2>
+
+                <div class="flex flex-wrap items-center gap-3">
+
+                    <a href="#fox"
+                        class="flex items-center gap-3 px-6 py-4 bg-white border border-[#D8DFD9] rounded-full text-[#1C645D] font-semibold hover:border-[#E6B856]">
+                        <span class="text-[#B08A28]">☾</span>
+                        Bedtime
+                    </a>
+
+                    <a href="#seed"
+                        class="flex items-center gap-3 px-6 py-4 bg-white border border-[#D8DFD9] rounded-full text-[#1C645D] font-semibold hover:border-[#E6B856]">
+                        <span class="text-[#B08A28]">✧</span>
+                        Fairy Tales
+                    </a>
+
+                    <a href="#popular-stories"
+                        class="flex items-center gap-3 px-6 py-4 bg-white border border-[#D8DFD9] rounded-full text-[#1C645D] font-semibold hover:border-[#E6B856]">
+                        <span class="text-[#B08A28]">◎</span>
+                        Adventure
+                    </a>
+
+                    <a href="#turtle"
+                        class="flex items-center gap-3 px-6 py-4 bg-white border border-[#D8DFD9] rounded-full text-[#1C645D] font-semibold hover:border-[#E6B856]">
+                        <span class="text-[#B08A28]">♧</span>
+                        Animals
+                    </a>
+
+                    <a href="#popular-stories"
+                        class="flex items-center gap-3 px-6 py-4 bg-white border border-[#D8DFD9] rounded-full text-[#1C645D] font-semibold hover:border-[#E6B856]">
+                        <span class="text-[#B08A28]">♧</span>
+                        Learning
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="featured-stories" class="bg-[#F4FAF7] px-6 py-8 scroll-mt-20">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="flex items-center justify-between mb-5">
+
+                    <div>
+
+                        <p class="text-sm font-bold text-[#B08A28] mb-2">
+                            EDITOR’S PICKS
+                        </p>
+
+
+                        <h2 class="text-3xl md:text-4xl font-bold text-[#1C645D]">
+                            Featured stories
+                        </h2>
+
+                        <p class="text-gray-500 mt-1">
+                            Three lovely places to begin.
+                        </p>
+
+                    </div>
+
+                    <a href="#popular-stories"
+                        class="hidden sm:inline-block bg-[#1C645D] text-white font-semibold px-5 py-3 rounded-xl hover:bg-[#15534E]">
+                        See all stories →
+                    </a>
+
+                </div>
+
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <article id="fox" class="bg-white border border-[#1C645D] rounded-2xl overflow-hidden">
+
+                        <img src="/src/assets/fox.png" alt="Cute rabbit under the moon"
+                            class="w-full h-52 object-cover">
+
+                        <div class="p-5">
+
+                            <div class="flex justify-between text-sm mb-3">
+                                <span class="font-bold text-[#1C645D]">BEDTIME</span>
+                                <span class="text-gray-500">4 min read</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-[#1C645D] mb-2">
+                                The Fox and the Moon
+                            </h3>
+
+                            <p class="text-gray-500 mb-3">
+                                A curious fox follows a silver glow into the quiet woods.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-[#E6B856] px-3 py-2 rounded-full text-sm">
+                                    Ages 3–6
+                                </span>
+
+                                <span class="bg-[#DFE9E9] px-3 py-2 rounded-full text-sm">
+                                    Sharing
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between items-center">
+
+                                <a href="#fox"
+                                    class="border border-[#1C645D] text-[#1C645D] px-4 py-2 rounded-xl font-semibold hover:bg-[#1C645D] hover:text-white transition">
+                                    Read story →
+                                </a>
+
+                                <button type="button" aria-label="Add Rabbit story to favorites"
+                                    onclick="toggleFavorite(this)" class="border border-gray-200 rounded-xl p-2">
+                                    🤍
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article id="dack" class="bg-white border border-[#1C645D] rounded-2xl overflow-hidden">
+
+                        <img src="/src/assets/dack.png" alt="Two cute turtles near a river"
+                            class="w-full h-52 object-cover">
+
+                        <div class="p-5">
+
+                            <div class="flex justify-between text-sm mb-3">
+                                <span class="font-bold text-[#1C645D]">KINDNES</span>
+                                <span class="text-gray-500">4 min read</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-[#1C645D] mb-2">
+                                The Lantern in the Rain
+                            </h3>
+
+                            <p class="text-gray-500 mb-3">
+                                A little lantern helps a lost duckling find its way home.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-[#E6B856] px-3 py-2 rounded-full text-sm">
+                                    Ages 4–7
+                                </span>
+
+                                <span class="bg-[#DFE9E9] px-3 py-2 rounded-full text-sm">
+                                    Perseverance
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between items-center">
+
+                                <a href="#dack"
+                                    class="border border-[#1C645D] text-[#1C645D] px-4 py-2 rounded-xl font-semibold hover:bg-[#1C645D] hover:text-white transition">
+                                    Read story →
+                                </a>
+
+                                <button type="button" aria-label="Add Turtle story to favorites"
+                                    onclick="toggleFavorite(this)" class="border border-gray-200 rounded-xl p-2">
+                                    🤍
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <article id="tt" class="bg-white border border-[#1C645D] rounded-2xl overflow-hidden">
+
+                        <img src="/src/assets/tt.png" alt="A glowing magic seed growing"
+                            class="w-full h-52 object-cover">
+
+                        <div class="p-5">
+
+                            <div class="flex justify-between text-sm mb-3">
+                                <span class="font-bold text-[#1C645D]">MAGIC</span>
+                                <span class="text-gray-500">4 min read</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-[#1C645D] mb-2">
+                                Mina and the Cloud Garden
+                            </h3>
+
+                            <p class="text-gray-500 mb-3">
+                                Mina plants a tiny seed and finds a garden above the clouds.
+                            </p>
+
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-[#E6B856] px-3 py-2 rounded-full text-sm">
+                                    Ages 5–8
+                                </span>
+
+                                <span class="bg-[#DFE9E9] px-3 py-2 rounded-full text-sm">
+                                    Patience
+                                </span>
+                            </div>
+
+                            <div class="flex justify-between items-center">
+
+                                <a href="#tt"
+                                    class="border border-[#1C645D] text-[#1C645D] px-4 py-2 rounded-xl font-semibold hover:bg-[#1C645D] hover:text-white transition">
+                                    Read story →
+                                </a>
+
+                                <button type="button" aria-label="Add Magic Seed story to favorites"
+                                    onclick="toggleFavorite(this)" class="border border-gray-200 rounded-xl p-2">
+                                    🤍
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="popular-stories" class="bg-[#F4FAF7] px-6 py-8 scroll-mt-20">
+
+            <div class="max-w-6xl mx-auto">
+
+                <div class="mb-5">
+                    <p class="text-sm font-bold text-[#B08A28] mb-2">
+                        READER FAVORITES
+                    </p>
+                    <h2 class="text-3xl md:text-4xl font-bold text-[#1C645D]">
+                        Popular stories
+                    </h2>
+
+                    <p class="text-gray-500 mt-1">
+                        The ones little readers come back to again and again.
+                    </p>
+
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <article class="bg-white border border-[#1C645D] rounded-2xl overflow-hidden">
+
+                        <img src="/src/assets/rabbit.png" alt="Cute rabbit under the moon"
+                            class="w-full h-52 object-cover">
+
+                        <div class="p-5">
+
+                            <div class="flex justify-between text-sm mb-3">
+                                <span class="font-bold text-[#1C645D]">ADVENTURE</span>
+                                <span class="text-gray-500">4 min read</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-[#1C645D] my-2">
+                                The Rabbit and the River
+                            </h3>
+
+                            <p class="text-gray-500 mb-4">
+                                A brave little rabbit looks for a way across a rushing river.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-[#E6B856] px-3 py-2 rounded-full text-sm">
+                                    Ages 5–7
+                                </span>
+
+                                <span class="bg-[#DFE9E9] px-3 py-2 rounded-full text-sm">
+                                    Courage
+                                </span>
+                            </div>
+
+                            <a href="#rabbit"
+                                class="inline-block border border-[#1C645D] text-[#1C645D] px-4 py-2 rounded-xl font-semibold hover:bg-[#1C645D] hover:text-white transition">
+                                Read story →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="bg-white border border-[#1C645D] rounded-2xl overflow-hidden">
+
+                        <img src="/src/assets/beer.png" alt="Two cute turtles near a river"
+                            class="w-full h-52 object-cover">
+
+                        <div class="p-5">
+                            <div class="flex justify-between text-sm mb-3">
+                                <span class="font-bold text-[#1C645D]">BEDTIME</span>
+                                <span class="text-gray-500">4 min read</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-[#1C645D] my-2">
+                                The Bear Who Couldn’t Sleep
+                            </h3>
+
+                            <p class="text-gray-500 mb-4">
+                                A tired bear learns to listen to the soft sounds of the forest.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-[#E6B856] px-3 py-2 rounded-full text-sm">
+                                    Ages 4–6
+                                </span>
+
+                                <span class="bg-[#DFE9E9] px-3 py-2 rounded-full text-sm">
+                                    Finding calm
+                                </span>
+                            </div>
+
+                            <a href="#turtle"
+                                class="inline-block border border-[#1C645D] text-[#1C645D] px-4 py-2 rounded-xl font-semibold hover:bg-[#1C645D] hover:text-white transition">
+                                Read story →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="bg-white border border-[#1C645D] rounded-2xl overflow-hidden">
+
+                        <img src="/src/assets/dragon.png" alt="A glowing magic seed growing"
+                            class="w-full h-52 object-cover">
+
+                        <div class="p-5">
+
+                            <div class="flex justify-between text-sm mb-3">
+                                <span class="font-bold text-[#1C645D]">MAGIC</span>
+                                <span class="text-gray-500">4 min read</span>
+                            </div>
+
+                            <h3 class="text-xl font-bold text-[#1C645D] my-2">
+                                The Dragon’s Pocket
+                            </h3>
+
+                            <p class="text-gray-500 mb-4">
+                                A shy dragon discovers that sharing can be its own kind of magic.
+                            </p>
+                            <div class="flex flex-wrap gap-2 mb-4">
+                                <span class="bg-[#E6B856] px-3 py-2 rounded-full text-sm">
+                                    Ages 6–8
+                                </span>
+
+                                <span class="bg-[#DFE9E9] px-3 py-2 rounded-full text-sm">
+                                    Sharing
+                                </span>
+                            </div>
+
+                            <a href="#seed"
+                                class="inline-block border border-[#1C645D] text-[#1C645D] px-4 py-2 rounded-xl font-semibold hover:bg-[#1C645D] hover:text-white transition">
+                                Read story →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="parents" class="px-4 md:px-6 py-8 bg-[#F4FAF7]">
+
+            <div
+                class="max-w-6xl mx-auto bg-[#E6B856] rounded-2xl px-6 py-7 md:px-8 flex flex-col md:flex-row items-center justify-between gap-5">
+
+                <div>
+
+                    <h2 class="font-serif text-2xl font-bold text-[#354F46] mb-2">
+                        A little help for grown-ups
+                    </h2>
+
+                    <p class="text-[#354F46] text-base">
+                        Age ranges and lessons make it easier to pick a story to read together.
+                    </p>
+
+
+                </div>
+
+                <a href="#featured-stories"
+                    class="inline-block bg-white text-[#1C645D] font-semibold px-5 py-3 rounded-xl whitespace-nowrap hover:bg-[#F4FAF7] hover:shadow-md transition">
+                    For parents →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+</body>
+
+</html>
